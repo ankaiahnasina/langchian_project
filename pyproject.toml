@@ -1,0 +1,10 @@
+[project]
+name = "closed-loop-service-agent"
+version = "0.1.0"
+description = "Salesforce closed-loop service agent with RAG and LLM"
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
